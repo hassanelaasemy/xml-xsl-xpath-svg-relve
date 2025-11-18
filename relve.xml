@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<releve xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="relve.xsd" RIB="1234567890">
+    <dateReleve>2025-01-01</dateReleve>
+    <solde>12000.50</solde>
+    <operations dateDebut="2025-12-12" dateFin="2025-12-31">
+        <operation type="CREDIT" date="2025-12-12" montant="1200.00" description="Virement Salaire"/>
+        <operation type="CREDIT" date="2025-12-15" montant="550.75" description="Remboursement"/>
+        
+        <operation type="DEBIT" date="2025-12-13" montant="45.99" description="Achat Supermarché"/>
+        <operation type="DEBIT" date="2025-12-14" montant="120.00" description="Retrait ATM"/>
+        <operation type="DEBIT" date="2025-12-16" montant="750.50" description="Loyer Decembre"/>
+        
+        <operation type="CREDIT" date="2025-12-17" montant="250.00" description="Prime Exceptionnelle"/>
+        
+        <operation type="DEBIT" date="2025-12-18" montant="15.00" description="Frais Bancaires"/>
+    </operations>
+</releve>

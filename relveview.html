@@ -1,0 +1,102 @@
+<!DOCTYPE HTML>
+<html>
+   <head>
+      <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+      <title>Relevé Bancaire - Analyse XSLT</title>
+      <style>
+                    body { font-family: Arial, sans-serif; margin: 20px; }
+                    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+                    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                    th { background-color: #f2f2f2; }
+                    .total { font-weight: bold; padding: 10px; background-color: #e6e6ff; }
+                    .credit { color: green; }
+                    .debit { color: red; }
+                </style>
+   </head>
+   <body>
+      <h1>Relevé Bancaire</h1>
+      <p>
+         **RIB** : 1234567890<br>
+         **Date du Relevé** : 2025-01-01<br>
+         **Solde Initial** : 12000.50</p>
+      <h3>Détail des Opérations</h3>
+      <table>
+         <tr>
+            <th>Type</th>
+            <th>Date</th>
+            <th>Montant</th>
+            <th>Description</th>
+         </tr>
+         <tr>
+            <td>CREDIT</td>
+            <td>2025-12-12</td>
+            <td class="credit">1200.00</td>
+            <td>Virement Salaire</td>
+         </tr>
+         <tr>
+            <td>CREDIT</td>
+            <td>2025-12-15</td>
+            <td class="credit">550.75</td>
+            <td>Remboursement</td>
+         </tr>
+         <tr>
+            <td>DEBIT</td>
+            <td>2025-12-13</td>
+            <td class="debit">45.99</td>
+            <td>Achat Supermarché</td>
+         </tr>
+         <tr>
+            <td>DEBIT</td>
+            <td>2025-12-14</td>
+            <td class="debit">120.00</td>
+            <td>Retrait ATM</td>
+         </tr>
+         <tr>
+            <td>DEBIT</td>
+            <td>2025-12-16</td>
+            <td class="debit">750.50</td>
+            <td>Loyer Decembre</td>
+         </tr>
+         <tr>
+            <td>CREDIT</td>
+            <td>2025-12-17</td>
+            <td class="credit">250.00</td>
+            <td>Prime Exceptionnelle</td>
+         </tr>
+         <tr>
+            <td>DEBIT</td>
+            <td>2025-12-18</td>
+            <td class="debit">15.00</td>
+            <td>Frais Bancaires</td>
+         </tr>
+      </table>
+      <h2>Totaux des Opérations</h2>
+      <div class="total">
+         <p>Total des Opérations de **Crédit** : <span class="credit">2000.75</span></p>
+         <p>Total des Opérations de **Débit** : <span class="debit">931.49</span></p>
+      </div>
+      <h2>Opérations de Type CREDIT</h2>
+      <table>
+         <tr>
+            <th>Date</th>
+            <th>Montant</th>
+            <th>Description</th>
+         </tr>
+         <tr>
+            <td>2025-12-12</td>
+            <td class="credit">1200.00</td>
+            <td>Virement Salaire</td>
+         </tr>
+         <tr>
+            <td>2025-12-15</td>
+            <td class="credit">550.75</td>
+            <td>Remboursement</td>
+         </tr>
+         <tr>
+            <td>2025-12-17</td>
+            <td class="credit">250.00</td>
+            <td>Prime Exceptionnelle</td>
+         </tr>
+      </table>
+   </body>
+</html>
